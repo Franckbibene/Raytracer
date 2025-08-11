@@ -1,0 +1,53 @@
+# Configuration of the camera
+camera :
+{
+    resolution = { width = 1920; height = 1080; };
+    position = { x = 0; y = -200; z = 20; };
+    rotation = { x = 0; y = 0; z = 0; };
+    fieldOfView = 72.0; # In degree
+};
+
+# Primitives in the scene
+primitives :
+{
+    # List of spheres
+    spheres = (
+        { x = 60; y = 50; z = 40; r = 25; color = { r = 255; g = 64; b = 64; }; },
+        { x = -40; y = 20; z = -10; r = 35; color = { r = 64; g = 255; b = 64; }; }
+    );
+
+    # List of planes
+    #planes = (
+    #    { position = 0; tilt = [1, 1]; color = { r = 64; g = 64; b = 255; }; }
+    #);
+
+    #triangles = (
+    #    { aX = -50; aY = 0; aZ = 0; bX = 50; bY = 0; bZ = 0; cX = 0; cY = 0; cZ = 50; color = {r = 255; g = 127; b = 255;}; }
+    #)
+
+    cones = (
+        {x = 0; y = -100; z = 0; angle = 90.0; radius = 2; color = {r = 255; g = 0; b = 0; }; }
+    );
+};
+
+# Light configuration
+lights :
+{
+    # List of point lights
+    point = (
+        { ambient = 0.4; diffuse = 0.6; x = 400; y = 100; z = 500; },
+        { ambient = 0.1; diffuse = 0.9; x = 600; y = 0; z = 300;}
+    );
+
+    # List of directional lights
+    #directional = (
+    #    { startX = 100, startY = 50; startZ = 250; directionX = 150; directionY = 50; directionZ = 900; r = 30 }
+    #);
+};
+
+image :
+{
+    width = 600;
+    r = 128;
+    height = 400;
+}
